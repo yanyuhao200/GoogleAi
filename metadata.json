@@ -1,0 +1,7 @@
+{
+  "name": "逻辑演武场 - AI 逻辑口才特训",
+  "description": "大师级AI逻辑口才特训应用，利用 Gemini 3 Pro 引擎重塑你的表达逻辑，支持即兴演讲、逻辑辩论与深度复盘。",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
